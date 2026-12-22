@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ordavo.app/sitemap.xml
+Sitemap: https://marvingawron.github.io/ordavo-website/sitemap.xml
