@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support und Kontakt · ordavo.</title>
+  <meta name="description" content="Hilfe, häufige Fragen und Kontakt zu ordavo.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5F2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151A23" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Support und Kontakt · ordavo.">
+  <meta property="og:description" content="Hilfe, häufige Fragen und Kontakt zu ordavo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ordavo.app/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://ordavo.app/support.html">
+  <link rel="canonical" href="https://ordavo.app/support.html">
+  <link rel="icon" href="assets/img/ordavo-symbol.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/kontakt.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="logo-light" src="assets/img/ordavo-wortbildmarke.svg" alt="ordavo. – zur Startseite" width="132" height="41">
+        <img class="logo-dark" src="assets/img/ordavo-wortbildmarke-hell.svg" alt="ordavo. – zur Startseite" width="132" height="41">
+      </a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li class="nav-start"><a href="index.html">Start</a></li>
+        <li><a href="support.html" aria-current="page">Support</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="wrap page-head">
+      <h1>Support und Kontakt</h1>
+      <p>Fragen zur App, ein Fehler oder eine Idee? Schreib uns. Wir antworten in der Regel innerhalb von drei Werktagen.</p>
+    </div>
+    <div class="wrap prose">
+      <h2 id="kontakt">Kontakt</h2>
+      <address>
+        Marvin Gawron<br>
+        <span class="todo">[Straße und Hausnummer]</span><br>
+        <span class="todo">[PLZ und Ort]</span><br>
+        Deutschland
+      </address>
+      <p>
+        Telefon: <span class="todo">[Telefonnummer]</span><br>
+        E-Mail: <span class="todo">[E-Mail-Adresse, z. B. support@ordavo.app]</span>
+      </p>
+
+      <h2 id="formular">Nachricht schreiben</h2>
+      <p>Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es wird nichts an unseren Server gesendet. Erst wenn du die E-Mail selbst abschickst, erhalten wir deine Angaben. Pflichtfelder sind mit „Pflichtfeld“ gekennzeichnet.</p>
+
+      <form class="form" id="kontaktformular" novalidate data-recipient="">
+        <div class="field">
+          <label for="f-name">Name <span class="note-small">(optional)</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-thema">Thema <span class="note-small">(Pflichtfeld)</span></label>
+          <select id="f-thema" name="thema" required aria-describedby="f-thema-fehler">
+            <option value="">Bitte wählen</option>
+            <option>Frage zur App</option>
+            <option>Fehler melden</option>
+            <option>Idee oder Wunsch</option>
+            <option>Datenschutz</option>
+            <option>Barrierefreiheit</option>
+            <option>Sonstiges</option>
+          </select>
+          <p class="error-text" id="f-thema-fehler" hidden>Bitte wähle ein Thema.</p>
+        </div>
+        <div class="field">
+          <label for="f-geraet">Gerät und Systemversion <span class="note-small">(optional)</span></label>
+          <p class="hint" id="f-geraet-hinweis">Hilft uns bei Fehlern, z. B. „iPhone 17, iOS 26.2“.</p>
+          <input id="f-geraet" name="geraet" type="text" aria-describedby="f-geraet-hinweis">
+        </div>
+        <div class="field">
+          <label for="f-nachricht">Nachricht <span class="note-small">(Pflichtfeld)</span></label>
+          <p class="hint" id="f-nachricht-hinweis">Bitte keine sensiblen Daten wie Passwörter oder Gesundheitsdaten.</p>
+          <textarea id="f-nachricht" name="nachricht" required aria-describedby="f-nachricht-hinweis f-nachricht-fehler"></textarea>
+          <p class="error-text" id="f-nachricht-fehler" hidden>Bitte schreib eine Nachricht.</p>
+        </div>
+        <div class="field">
+          <div class="check">
+            <input id="f-einwilligung" name="einwilligung" type="checkbox" required aria-describedby="f-einwilligung-fehler">
+            <label for="f-einwilligung" style="font-weight:400">Ich bin einverstanden, dass meine Angaben und meine E-Mail-Adresse zur Bearbeitung meiner Anfrage verwendet werden. Details stehen in der <a href="datenschutz.html#kontaktaufnahme">Datenschutzerklärung</a>. Ich kann die Einwilligung jederzeit per E-Mail widerrufen. <span class="note-small">(Pflichtfeld)</span></label>
+          </div>
+          <p class="error-text" id="f-einwilligung-fehler" hidden>Bitte bestätige die Einwilligung.</p>
+        </div>
+        <div>
+          <button class="button" type="submit">E-Mail vorbereiten</button>
+        </div>
+        <p class="form-status" id="f-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <h2 id="faq">Häufige Fragen</h2>
+      <h3>Brauche ich ein Konto?</h3>
+      <p>Nein. ordavo. funktioniert ohne Registrierung und ohne Internetverbindung.</p>
+      <h3>Wo werden meine Daten gespeichert?</h3>
+      <p>Ausschließlich lokal auf deinem Gerät. Wir betreiben keinen Server für App-Daten und können deine Inhalte nicht sehen.</p>
+      <h3>Synchronisiert ordavo. zwischen meinen Geräten?</h3>
+      <p>Nein, derzeit nicht automatisch. Jedes Gerät hat einen eigenen Datenbestand. Über <strong>Einstellungen → Backup</strong> kannst du eine Sicherungsdatei exportieren und auf einem anderen Gerät wiederherstellen. Beim Wiederherstellen werden die vorhandenen Daten auf dem Zielgerät ersetzt.</p>
+      <h3>Wie sichere ich meine Daten?</h3>
+      <p>Exportiere regelmäßig ein Backup und bewahre die Datei an einem sicheren Ort auf. Die Datei ist nicht verschlüsselt. Behandle sie wie ein vertrauliches Dokument.</p>
+      <h3>Wie lösche ich meine Daten?</h3>
+      <p>Einzelne Einträge löschst du in der App. Gelöschte Einträge liegen zunächst im Papierkorb und können dort endgültig entfernt werden. Wenn du die App vom Gerät löschst, werden alle ihre Daten entfernt. Exportierte Backup-Dateien musst du selbst löschen.</p>
+      <h3>Welche Systeme werden unterstützt?</h3>
+      <p>iOS 26, iPadOS 26 und macOS 26 oder neuer.</p>
+      <h3>Ich habe eine Erstattungsfrage.</h3>
+      <p>Käufe im App Store wickelt Apple ab. Wie das geht, steht unter <a href="erstattung.html">Erstattung und Widerruf</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <img class="symbol" src="assets/img/ordavo-symbol.svg" alt="" width="32" height="32">
+        <p>ordavo. ist ein persönlicher Arbeitsplatz für Aufgaben und Wissen auf iPhone, iPad und Mac.</p>
+        <p>© 2026 Marvin Gawron</p>
+      </div>
+      <nav aria-label="Rechtliches und Service">
+        <ul>
+          <li><a href="support.html" aria-current="page">Support und Kontakt</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li>
+          <li><a href="cookies.html">Cookie-Richtlinie</a></li>
+          <li><a href="erstattung.html">Erstattung und Widerruf</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
