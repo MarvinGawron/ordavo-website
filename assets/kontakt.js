@@ -9,11 +9,12 @@
   var form = document.getElementById("kontaktformular");
   if (!form) return;
 
-  var status = document.getElementById("f-status");
+  var field = function (id) { return document.getElementById("f-" + id); };
+  var status = field("status");
   var checks = [
-    { el: form.elements.thema, error: "f-thema-fehler" },
-    { el: form.elements.nachricht, error: "f-nachricht-fehler" },
-    { el: form.elements.einwilligung, error: "f-einwilligung-fehler" }
+    { el: field("thema"), error: "f-thema-fehler" },
+    { el: field("nachricht"), error: "f-nachricht-fehler" },
+    { el: field("einwilligung"), error: "f-einwilligung-fehler" }
   ];
 
   function filled(el) {
@@ -54,17 +55,21 @@
       return;
     }
 
-    var name = form.elements.name.value.trim();
-    var device = form.elements.geraet.value.trim();
-    var lines = [form.elements.nachricht.value.trim(), ""];
+    var name = field("name").value.trim();
+    var device = field("geraet").value.trim();
+    var lines = [field("nachricht").value.trim(), ""];
     if (device) lines.push("Gerät: " + device);
     if (name) lines.push("Name: " + name);
 
     var href = "mailto:" + recipient +
-      "?subject=" + encodeURIComponent("ordavo. · " + form.elements.thema.value) +
+      "?subject=" + encodeURIComponent("ordavo. · " + field("thema").value) +
       "&body=" + encodeURIComponent(lines.join("\n"));
 
     status.textContent = "Dein E-Mail-Programm wird geöffnet. Bitte sende die Nachricht dort ab.";
     window.location.href = href;
   });
+
+  // Erst jetzt ist sichergestellt, dass der Browser das Formular nicht selbst absendet.
+  field("felder").disabled = false;
+  field("ohne-skript").hidden = true;
 })();

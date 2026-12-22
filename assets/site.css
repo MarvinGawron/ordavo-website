@@ -215,8 +215,12 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .button:hover { filter: brightness(1.08); }
 .button.secondary { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+/* Not a link yet: the app is not in the App Store. */
+.button.soon { cursor: default; background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; opacity: 0.85; }
+.button.soon:hover { filter: none; }
 .hero .button { background: var(--cream); color: var(--charcoal); }
 .hero .button.secondary { background: transparent; color: #f5f1ec; }
+.hero .button.soon { background: transparent; color: #f5f1ec; box-shadow: none; padding-inline: 0; }
 .hero :focus-visible { outline-color: var(--cream); }
 
 .note-small { font-size: 0.9375rem; color: var(--muted); }
@@ -324,6 +328,9 @@ section.block + section.block { padding-top: 0; }
 
 /* Formular */
 .form { display: grid; gap: 20px; max-width: 38rem; }
+.form-fields { display: grid; gap: 20px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.form-fields:disabled { opacity: 0.55; }
+.form-hint { margin: 0; }
 .field { display: grid; gap: 6px; }
 .field label, .field legend { font-weight: 700; }
 .field .hint { font-size: 0.9375rem; color: var(--muted); margin: 0; }

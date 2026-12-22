@@ -60,13 +60,16 @@
       <p>Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es wird nichts an unseren Server gesendet. Erst wenn du die E-Mail selbst abschickst, erhalten wir deine Angaben. Pflichtfelder sind mit „Pflichtfeld“ gekennzeichnet.</p>
 
       <form class="form" id="kontaktformular" novalidate data-recipient="marvingawron@outlook.com">
+        <p class="form-hint" id="f-ohne-skript">Das Formular ist noch nicht bereit oder braucht JavaScript. Du kannst uns auch direkt schreiben: <a href="mailto:marvingawron@outlook.com">marvingawron@outlook.com</a></p>
+        <fieldset class="form-fields" id="f-felder" disabled>
+        <legend class="visually-hidden">Nachricht an den Support</legend>
         <div class="field">
           <label for="f-name">Name <span class="note-small">(optional)</span></label>
-          <input id="f-name" name="name" type="text" autocomplete="name">
+          <input id="f-name" type="text" autocomplete="name">
         </div>
         <div class="field">
           <label for="f-thema">Thema <span class="note-small">(Pflichtfeld)</span></label>
-          <select id="f-thema" name="thema" required aria-describedby="f-thema-fehler">
+          <select id="f-thema" required aria-describedby="f-thema-fehler">
             <option value="">Bitte wählen</option>
             <option>Frage zur App</option>
             <option>Fehler melden</option>
@@ -80,17 +83,17 @@
         <div class="field">
           <label for="f-geraet">Gerät und Systemversion <span class="note-small">(optional)</span></label>
           <p class="hint" id="f-geraet-hinweis">Hilft uns bei Fehlern, z. B. „iPhone 17, iOS 26.2“.</p>
-          <input id="f-geraet" name="geraet" type="text" aria-describedby="f-geraet-hinweis">
+          <input id="f-geraet" type="text" aria-describedby="f-geraet-hinweis">
         </div>
         <div class="field">
           <label for="f-nachricht">Nachricht <span class="note-small">(Pflichtfeld)</span></label>
           <p class="hint" id="f-nachricht-hinweis">Bitte keine sensiblen Daten wie Passwörter oder Gesundheitsdaten.</p>
-          <textarea id="f-nachricht" name="nachricht" required aria-describedby="f-nachricht-hinweis f-nachricht-fehler"></textarea>
+          <textarea id="f-nachricht" required aria-describedby="f-nachricht-hinweis f-nachricht-fehler"></textarea>
           <p class="error-text" id="f-nachricht-fehler" hidden>Bitte schreib eine Nachricht.</p>
         </div>
         <div class="field">
           <div class="check">
-            <input id="f-einwilligung" name="einwilligung" type="checkbox" required aria-describedby="f-einwilligung-fehler">
+            <input id="f-einwilligung" type="checkbox" required aria-describedby="f-einwilligung-fehler">
             <label for="f-einwilligung" style="font-weight:400">Ich bin einverstanden, dass meine Angaben und meine E-Mail-Adresse zur Bearbeitung meiner Anfrage verwendet werden. Details stehen in der <a href="datenschutz.html#kontaktaufnahme">Datenschutzerklärung</a>. Ich kann die Einwilligung jederzeit per E-Mail widerrufen. <span class="note-small">(Pflichtfeld)</span></label>
           </div>
           <p class="error-text" id="f-einwilligung-fehler" hidden>Bitte bestätige die Einwilligung.</p>
@@ -98,6 +101,7 @@
         <div>
           <button class="button" type="submit">E-Mail vorbereiten</button>
         </div>
+        </fieldset>
         <p class="form-status" id="f-status" role="status" aria-live="polite"></p>
       </form>
 
@@ -111,7 +115,8 @@
       <h3>Wie sichere ich meine Daten?</h3>
       <p>Exportiere regelmäßig ein Backup und bewahre die Datei an einem sicheren Ort auf. Die Datei ist nicht verschlüsselt. Behandle sie wie ein vertrauliches Dokument.</p>
       <h3>Wie lösche ich meine Daten?</h3>
-      <p>Einzelne Einträge löschst du in der App. Gelöschte Einträge liegen zunächst im Papierkorb und können dort endgültig entfernt werden. Wenn du die App vom Gerät löschst, werden alle ihre Daten entfernt. Exportierte Backup-Dateien musst du selbst löschen.</p>
+      <p>Einzelne Einträge löschst du in der App. Gelöschte Einträge liegen zunächst im Papierkorb und können dort endgültig entfernt werden. Mit <strong>Einstellungen → Alle Daten zurücksetzen</strong> entfernst du alle Einträge auf einmal. Davor speichert die App eine automatische Kopie, damit du ein Versehen rückgängig machen kannst. Diese Kopien löschst du ebenfalls in den Einstellungen mit <strong>Automatische Kopien löschen</strong>.</p>
+      <p>Wenn du die App vom iPhone oder iPad löschst, entfernt das System alle ihre Daten. Auf dem Mac kann der Datenordner der App bestehen bleiben, setze die Daten dort vorher zurück und lösche die automatischen Kopien. Exportierte Backup-Dateien musst du immer selbst löschen.</p>
       <h3>Welche Systeme werden unterstützt?</h3>
       <p>iOS 26, iPadOS 26 und macOS 26 oder neuer.</p>
       <h3>Ich habe eine Erstattungsfrage.</h3>
